@@ -60,12 +60,12 @@
 
             pnpmDeps = buildPkgs.fetchPnpmDeps {
               inherit (finalAttrs) pname version src;
-              pnpm = buildPkgs.pnpm_10;
+              pnpm = buildPkgs.pnpm;
               fetcherVersion = 3;
-              hash = "sha256-Iqd0AgO7V63Nyo8UJebaXz2SW4dmpQrAjui2IHbYIz8="; # @pnpm-deps-hash (auto-updated by CI)
+              hash = "sha256-kRbgQ/wVIjF0ZnWZfhAS+F/85VZmST2sQXdtxif61MM="; # @pnpm-deps-hash (auto-updated by CI)
             };
 
-            nativeBuildInputs = [ buildPkgs.nodejs_24 buildPkgs.pnpm_10 buildPkgs.pnpmConfigHook ];
+            nativeBuildInputs = [ buildPkgs.nodejs_24 buildPkgs.pnpm buildPkgs.pnpmConfigHook ];
 
             buildPhase = ''
               runHook preBuild
